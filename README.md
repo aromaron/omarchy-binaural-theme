@@ -21,3 +21,8 @@ All four are 4K. The first three open with a seven-second intro that ends on the
 4. Pillars of Creation
 
 Image credits and licenses are in [CREDITS.md](CREDITS.md).
+
+## License
+
+[MIT](LICENSE) for `colors.toml` and the other theme files. The images in `backgrounds/`, also seen in
+`preview.png`, belong to their owners and keep their own terms: see [CREDITS.md](CREDITS.md).
