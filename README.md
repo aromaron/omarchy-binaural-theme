@@ -1,5 +1,7 @@
 # Binaural
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/binaural)
+
 A near-black [Omarchy](https://omarchy.org) theme with teal and ember accents, inspired by
 the space photography around Pearl Jam's album *Binaural*. It is an unofficial fan theme.
 
